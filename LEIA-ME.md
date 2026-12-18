@@ -14,7 +14,7 @@ Opcionalmente, na pasta extraída, execute `python -m http.server 8000` e acesse
 - assets/: fotos do mentor, imagens dos módulos e GSAP 3.12.5.
 
 ## Editar
-Altere textos e links no index.html. O WhatsApp configurado é https://wa.me/5511911265365.
+Altere textos e links no index.html. O WhatsApp configurado é https://wa.me/5511999999999.
 Altere cores, espaçamentos e velocidades das animações no styles.css.
 O site respeita a preferência do dispositivo por movimento reduzido.
 
